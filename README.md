@@ -130,9 +130,10 @@ If no message comes up after Apply, there is nothing more to do.
 
 When the Backup check box (Alt+B) is ticked, Apply first saves the settings it will change as one backup file in the `EasySetBackup` folder beside the program. Each backup is a single .oabi file named by its date and time, such as `20261117_144900.oabi`. If saving fails, nothing is changed. When Backup is not ticked, nothing is saved, so Undo cannot put that change back.
 
-Undo last change (Alt+U) is shown only when there is a change to undo. It asks first, with No as the default, then puts the earlier settings back. It asks you to restart only when it puts back the language for non-Unicode programs. Choose it again to go one more change back.
+Undo last change (Alt+U) is shown only when there is a change to undo. It asks first, with No as the default, then puts the earlier settings back. A message says when something needs a restart or signing out to change back. Choose it again to go one more change back.
 
 - Put the program in a folder you can write to, such as Documents or a USB flash drive, not Program Files.
+- A backup belongs to the PC and the user it was made on. When you use the program on several PCs from one flash drive, Undo offers only the backups of the PC you are using.
 - Only EasySet can open a .oabi file.
 - An undone backup stays as a file ending in _undone.oabi. Do not rename or move the .oabi files, or Undo cannot find them.
 - Undo puts back each saved part of the settings as a whole. Other settings in the same part that you changed after that go back too.
@@ -142,6 +143,8 @@ Undo last change (Alt+U) is shown only when there is a change to undo. It asks f
 Each time it opens, EasySet checks whether there is a newer version. Nothing else is sent. Without an internet connection, or when there is nothing new, it says nothing.
 
 When there is a newer version, it asks first, with Yes as the default. Choose Yes and it downloads the new version, checks that the file arrived whole, puts it in place of this one, and opens it again. Choose No to keep this version; it asks again next time.
+
+While it downloads, the window shows only the Status box and only three keys work: Space says the percentage, F5 the status, and Escape stops the download (it asks first, then keeps this version). Apply and Undo also show only the Status box, but Escape cannot stop them, because stopping half way could leave settings half changed.
 
 ## Other things to know
 
